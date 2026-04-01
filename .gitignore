@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-user/
+dist-admin/
+android/.gradle/
+android/build/
+android/app/build/
+android/capacitor-cordova-android-plugins/build/
+
+# Environment files
+.env
+.env.*
+server/.env
+
+# Database files
+*.db
+*.db-shm
+*.db-wal
+
+# Local artifacts
+*.apk
+*.keystore
+*.jks
+android/local.properties
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
